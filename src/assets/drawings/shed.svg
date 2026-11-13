@@ -1,0 +1,83 @@
+<svg width="321" height="340" viewBox="0 0 321 340" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g id="Variant=Shed">
+<g id="Drawing">
+<path id="Vector" d="M240 153L237.409 154.5M202 175L204.591 173.5M208.909 171L214.091 168M218.409 165.5L223.591 162.5M227.909 160L233.091 157" stroke-width="1.25" stroke="#14160A"/>
+<path id="Vector_2" d="M119 223L116.477 224.432M82 244L84.5227 242.568M88.7273 240.182L93.7727 237.318M97.9773 234.932L103.023 232.068M107.227 229.682L112.273 226.818" stroke-width="1.25" stroke="#14160A"/>
+<path id="Vector_3" d="M161 151V147.891M161 94V97.1091M161 102.291V108.509M161 113.691V119.909M161 125.091V131.309M161 136.491V142.709" stroke-width="1.25" stroke="#14160A"/>
+<path id="Vector_4" d="M297 224L292 227V142L297 139V224Z" fill="#859F04" stroke-width="2" stroke-linejoin="round" stroke="#14160A"/>
+<path id="Vector_5" d="M177 161L292 227V142L177 75V161Z" fill="#859F04" stroke-width="2" stroke-linejoin="round" stroke="#14160A"/>
+<path id="Vector_6" d="M182 72L297 139L292 142L177 75L182 72Z" fill="#859F04" stroke-width="2" stroke-linejoin="round" stroke="#14160A"/>
+<path id="Vector_7" d="M111 161L29 208V123L111 75V161Z" fill="#859F04" stroke-width="2" stroke-linejoin="round" stroke="#14160A"/>
+<path id="Vector_8" d="M24 205L29 208V123L24 120V205Z" fill="#859F04" stroke-width="2" stroke-linejoin="round" stroke="#14160A"/>
+<path id="Vector_9" d="M106 72L111 75L29 123L24 120L106 72Z" fill="#859F04" stroke-width="2" stroke-linejoin="round" stroke="#14160A"/>
+<path id="Vector_10" d="M272 104L225 131V126L272 98V104Z" fill="#859F04" stroke-width="2" stroke-linejoin="round" stroke="#14160A"/>
+<path id="Vector_11" d="M96 57L225 131V126L96 52V57Z" fill="#859F04" stroke-width="2" stroke-linejoin="round" stroke="#14160A"/>
+<path id="Vector_12" d="M144 24L272 98L225 126L96 52L144 24Z" fill="#859F04" stroke-width="2" stroke-linejoin="round" stroke="#14160A"/>
+<path id="Vector_13" d="M259 256L177 303V294L259 246V256Z" fill="#859F04" stroke-width="2" stroke-linejoin="round" stroke="#14160A"/>
+<path id="Vector_14" d="M62 237L177 303V294L62 227V237Z" fill="#859F04" stroke-width="2" stroke-linejoin="round" stroke="#14160A"/>
+<path id="Vector_15" d="M144 180L259 246L177 294L62 227L144 180Z" fill="#859F04" stroke-width="2" stroke-linejoin="round" stroke="#14160A"/>
+<path id="Vector_16" d="M225 112L177 140V134L225 107V112Z" fill="#859F04" stroke-width="2" stroke-linejoin="round" stroke="#14160A"/>
+<path id="Vector_17" d="M49 66L177 140V134L49 60V66Z" fill="#859F04" stroke-width="2" stroke-linejoin="round" stroke="#14160A"/>
+<path id="Vector_18" d="M96 33L225 107L177 134L49 60L96 33Z" fill="#859F04" stroke-width="2" stroke-linejoin="round" stroke="#14160A"/>
+<path id="Vector_19" d="M144 313L139 316V230L144 227V313Z" fill="#859F04" stroke-width="2" stroke-linejoin="round" stroke="#14160A"/>
+<path id="Vector_20" d="M24 249L139 316V230L24 164V249Z" fill="#859F04" stroke-width="2" stroke-linejoin="round" stroke="#14160A"/>
+<path id="Vector_21" d="M29 161L144 227L139 230L24 164L29 161Z" fill="#859F04" stroke-width="2" stroke-linejoin="round" stroke="#14160A"/>
+<path id="Vector_22" d="M297 268L215 316V230L297 183V268Z" fill="#859F04" stroke-width="2" stroke-linejoin="round" stroke="#14160A"/>
+<path id="Vector_23" d="M210 313L215 316V230L210 227V313Z" fill="#859F04" stroke-width="2" stroke-linejoin="round" stroke="#14160A"/>
+<path id="Vector_24" d="M292 180L297 183L215 230L210 227L292 180Z" fill="#859F04" stroke-width="2" stroke-linejoin="round" stroke="#14160A"/>
+<path id="Vector_25" d="M73 306L70 308V238L73 236V306Z" fill="white" stroke-width="2" stroke-linejoin="round" stroke="#14160A"/>
+<path id="Vector_26" d="M29 284L70 308V238L29 214V284Z" fill="white" stroke-width="2" stroke-linejoin="round" stroke="#14160A"/>
+<path id="Vector_27" d="M32 212L73 236L70 238L29 214L32 212Z" fill="white" stroke-width="2" stroke-linejoin="round" stroke="#14160A"/>
+</g>
+<g id="Part callout">
+<g id="Balloon">
+<mask id="path-28-inside-1_19_538" fill="white">
+<path d="M210 294C210 285.163 217.163 278 226 278C234.837 278 242 285.163 242 294C242 302.837 234.837 310 226 310C217.163 310 210 302.837 210 294Z"/>
+</mask>
+<path d="M210 294C210 285.163 217.163 278 226 278C234.837 278 242 285.163 242 294C242 302.837 234.837 310 226 310C217.163 310 210 302.837 210 294Z" fill="white"/>
+<path d="M210 294M242 294M242 294M210 294M226 278M242 294M226 310M210 294M226 310V308C218.268 308 212 301.732 212 294H210H208C208 303.941 216.059 312 226 312V310ZM242 294H240C240 301.732 233.732 308 226 308V310V312C235.941 312 244 303.941 244 294H242ZM226 278V280C233.732 280 240 286.268 240 294H242H244C244 284.059 235.941 276 226 276V278ZM226 278V276C216.059 276 208 284.059 208 294H210H212C212 286.268 218.268 280 226 280V278Z" fill="#14160A" mask="url(#path-28-inside-1_19_538)"/>
+<text id="Number" fill="#14160A" style="white-space: pre" xml:space="preserve" font-family="Google Sans Code" font-size="14" font-weight="500" letter-spacing="0em"><tspan x="217.5" y="298.76">01</tspan></text>
+</g>
+</g>
+<g id="Part callout_2">
+<g id="Balloon_2">
+<mask id="path-31-inside-2_19_538" fill="white">
+<path d="M44 110C44 101.163 51.1634 94 60 94C68.8366 94 76 101.163 76 110C76 118.837 68.8366 126 60 126C51.1634 126 44 118.837 44 110Z"/>
+</mask>
+<path d="M44 110C44 101.163 51.1634 94 60 94C68.8366 94 76 101.163 76 110C76 118.837 68.8366 126 60 126C51.1634 126 44 118.837 44 110Z" fill="white"/>
+<path d="M44 110M76 110M76 110M44 110M60 94M76 110M60 126M44 110M60 126V124C52.268 124 46 117.732 46 110H44H42C42 119.941 50.0589 128 60 128V126ZM76 110H74C74 117.732 67.732 124 60 124V126V128C69.9411 128 78 119.941 78 110H76ZM60 94V96C67.732 96 74 102.268 74 110H76H78C78 100.059 69.9411 92 60 92V94ZM60 94V92C50.0589 92 42 100.059 42 110H44H46C46 102.268 52.268 96 60 96V94Z" fill="#14160A" mask="url(#path-31-inside-2_19_538)"/>
+<text id="Number_2" fill="#14160A" style="white-space: pre" xml:space="preserve" font-family="Google Sans Code" font-size="14" font-weight="500" letter-spacing="0em"><tspan x="51.5" y="114.76">02</tspan></text>
+</g>
+</g>
+<g id="Part callout_3">
+<g id="Balloon_3">
+<mask id="path-34-inside-3_19_538" fill="white">
+<path d="M248 192C248 183.163 255.163 176 264 176C272.837 176 280 183.163 280 192C280 200.837 272.837 208 264 208C255.163 208 248 200.837 248 192Z"/>
+</mask>
+<path d="M248 192C248 183.163 255.163 176 264 176C272.837 176 280 183.163 280 192C280 200.837 272.837 208 264 208C255.163 208 248 200.837 248 192Z" fill="white"/>
+<path d="M248 192M280 192M280 192M248 192M264 176M280 192M264 208M248 192M264 208V206C256.268 206 250 199.732 250 192H248H246C246 201.941 254.059 210 264 210V208ZM280 192H278C278 199.732 271.732 206 264 206V208V210C273.941 210 282 201.941 282 192H280ZM264 176V178C271.732 178 278 184.268 278 192H280H282C282 182.059 273.941 174 264 174V176ZM264 176V174C254.059 174 246 182.059 246 192H248H250C250 184.268 256.268 178 264 178V176Z" fill="#14160A" mask="url(#path-34-inside-3_19_538)"/>
+<text id="Number_3" fill="#14160A" style="white-space: pre" xml:space="preserve" font-family="Google Sans Code" font-size="14" font-weight="500" letter-spacing="0em"><tspan x="255.5" y="196.76">03</tspan></text>
+</g>
+</g>
+<g id="Part callout_4">
+<g id="Balloon_4">
+<mask id="path-37-inside-4_19_538" fill="white">
+<path d="M12 233C12 224.163 19.1634 217 28 217C36.8366 217 44 224.163 44 233C44 241.837 36.8366 249 28 249C19.1634 249 12 241.837 12 233Z"/>
+</mask>
+<path d="M12 233C12 224.163 19.1634 217 28 217C36.8366 217 44 224.163 44 233C44 241.837 36.8366 249 28 249C19.1634 249 12 241.837 12 233Z" fill="white"/>
+<path d="M12 233M44 233M44 233M12 233M28 217M44 233M28 249M12 233M28 249V247C20.268 247 14 240.732 14 233H12H10C10 242.941 18.0589 251 28 251V249ZM44 233H42C42 240.732 35.732 247 28 247V249V251C37.9411 251 46 242.941 46 233H44ZM28 217V219C35.732 219 42 225.268 42 233H44H46C46 223.059 37.9411 215 28 215V217ZM28 217V215C18.0589 215 10 223.059 10 233H12H14C14 225.268 20.268 219 28 219V217Z" fill="#14160A" mask="url(#path-37-inside-4_19_538)"/>
+<text id="Number_4" fill="#14160A" style="white-space: pre" xml:space="preserve" font-family="Google Sans Code" font-size="14" font-weight="500" letter-spacing="0em"><tspan x="19.5" y="237.76">04</tspan></text>
+</g>
+</g>
+<g id="Part callout_5">
+<g id="Balloon_5">
+<mask id="path-40-inside-5_19_538" fill="white">
+<path d="M283 52C283 43.1634 290.163 36 299 36C307.837 36 315 43.1634 315 52C315 60.8366 307.837 68 299 68C290.163 68 283 60.8366 283 52Z"/>
+</mask>
+<path d="M283 52C283 43.1634 290.163 36 299 36C307.837 36 315 43.1634 315 52C315 60.8366 307.837 68 299 68C290.163 68 283 60.8366 283 52Z" fill="white"/>
+<path d="M283 52M315 52M315 52M283 52M299 36M315 52M299 68M283 52M299 68V66C291.268 66 285 59.732 285 52H283H281C281 61.9411 289.059 70 299 70V68ZM315 52H313C313 59.732 306.732 66 299 66V68V70C308.941 70 317 61.9411 317 52H315ZM299 36V38C306.732 38 313 44.268 313 52H315H317C317 42.0589 308.941 34 299 34V36ZM299 36V34C289.059 34 281 42.0589 281 52H283H285C285 44.268 291.268 38 299 38V36Z" fill="#14160A" mask="url(#path-40-inside-5_19_538)"/>
+<text id="Number_5" fill="#14160A" style="white-space: pre" xml:space="preserve" font-family="Google Sans Code" font-size="14" font-weight="500" letter-spacing="0em"><tspan x="290.5" y="56.76">05</tspan></text>
+</g>
+</g>
+</g>
+</svg>

@@ -1,0 +1,145 @@
+{
+  "pricePerManual": 19,
+  "setPrice": 79,
+  "set": { "slug": "barn-shelf", "name": "The Barn Shelf", "pages": 212, "plans": 50, "parts": 232 },
+  "manuals": [
+    {
+      "slug": "chicken-coop",
+      "n": 1,
+      "drawing": "coop",
+      "title": "The Chicken Coop",
+      "task": "Coop",
+      "headline": "A chicken coop, in 47 parts.",
+      "summary": "The Chicken Coop manual: a 6 × 4 ft build in 14 assemblies, with one bill of materials.",
+      "pages": 38,
+      "plans": 9,
+      "parts": 47,
+      "scale": "1:12",
+      "sizeMb": 6.1,
+      "assemblies": [
+        ["Ridge", "Ridge board, pine", 1, "2 × 4 in, 7 ft"],
+        ["Roof sheets", "Roof sheet, corrugated", 4, "26 in × 4 ft"],
+        ["Front wall", "Front wall frame", 1, "6 × 3 ft"],
+        ["Door", "Door, Z-braced", 1, "19 × 29 in"],
+        ["Side wall, east", "Side wall, east, 1/2 in hardware cloth", 1, "6 × 3 ft frame"],
+        ["Nest lid", "Nest lid, hinged", 1, "24 × 14 in"],
+        ["Nest box", "Nest box, three bays", 1, "36 × 14 × 12 in"],
+        ["Back wall", "Back wall, T1-11 siding", 1, "6 × 3 ft"],
+        ["Side wall, west", "Side wall, west, solid", 1, "4 × 3 ft"],
+        ["Perches", "Perch, 2 × 2 pine", 2, "46 in"],
+        ["Floor", "Floor, 3/4 in exterior plywood", 1, "6 × 4 ft"],
+        ["Joists", "Floor joist, 2 × 4", 3, "4 ft"],
+        ["Legs", "Leg, pressure-treated 4 × 4", 4, "2 ft"],
+        ["Ramp", "Ramp cleats, 1 × 2", 8, "16 in"]
+      ],
+      "sampleRows": [1, 2, 3, 4, 5, 6, 7, 14]
+    },
+    {
+      "slug": "kitchen-beds",
+      "n": 2,
+      "drawing": "beds",
+      "title": "The Kitchen Beds",
+      "task": "Garden",
+      "headline": "Two kitchen beds, in 29 parts.",
+      "summary": "The Kitchen Beds manual: two 8 × 4 ft raised beds in 4 assemblies, cut from standard cedar boards.",
+      "pages": 34,
+      "plans": 7,
+      "parts": 29,
+      "scale": "1:16",
+      "sizeMb": 5.4,
+      "assemblies": [
+        ["Corner posts", "Corner post, cedar 4 × 4", 8, "22 in"],
+        ["Long sides", "Long side board, cedar 2 × 10", 8, "8 ft"],
+        ["Short ends", "Short end board, cedar 2 × 10", 8, "4 ft"],
+        ["Cap rail", "Cap rail, cedar 2 × 6", 4, "8 ft, mitred"]
+      ],
+      "sampleRows": [1, 2, 3, 4]
+    },
+    {
+      "slug": "rain-cistern",
+      "n": 3,
+      "drawing": "cistern",
+      "title": "The Rain Cistern",
+      "task": "Water",
+      "headline": "A rain cistern, in 31 parts.",
+      "summary": "The Rain Cistern manual: a 275-gallon tank on a 3 ft stand, with diverter and overflow, in 5 assemblies.",
+      "pages": 32,
+      "plans": 8,
+      "parts": 31,
+      "scale": "1:10",
+      "sizeMb": 5.2,
+      "assemblies": [
+        ["Stand", "Stand frame, pressure-treated 4 × 4", 1, "40 × 40 × 36 in"],
+        ["Tank", "Tank, food-grade, 275 gal", 1, "48 × 40 in"],
+        ["Lid", "Lid with mesh screen", 1, "24 in dia."],
+        ["Diverter", "Downspout diverter, 3 in", 1, "with 6 ft hose"],
+        ["Overflow", "Overflow outlet, 2 in PVC", 1, "10 ft run"]
+      ],
+      "sampleRows": [1, 2, 3, 4, 5]
+    },
+    {
+      "slug": "field-fence",
+      "n": 4,
+      "drawing": "fence",
+      "title": "The Field Fence",
+      "task": "Fence",
+      "headline": "A field fence, in 24 parts.",
+      "summary": "The Field Fence manual: 100 ft of welded-wire fence on wooden posts, with corner bracing, in 3 assemblies.",
+      "pages": 28,
+      "plans": 6,
+      "parts": 24,
+      "scale": "1:24",
+      "sizeMb": 4.3,
+      "assemblies": [
+        ["Line posts", "Line post, 4 in round, treated", 11, "8 ft"],
+        ["Wire panel", "Welded wire, 2 × 4 in mesh", 1, "4 × 100 ft roll"],
+        ["Top rail", "Top rail, 2 × 4", 10, "10 ft"]
+      ],
+      "sampleRows": [1, 2, 3]
+    },
+    {
+      "slug": "tool-shed",
+      "n": 5,
+      "drawing": "shed",
+      "title": "The Tool Shed",
+      "task": "Store",
+      "headline": "A tool shed, in 63 parts.",
+      "summary": "The Tool Shed manual: an 8 × 6 ft lean-to shed on skids, with a full-height door, in 5 assemblies.",
+      "pages": 44,
+      "plans": 11,
+      "parts": 63,
+      "scale": "1:20",
+      "sizeMb": 7.8,
+      "assemblies": [
+        ["Floor", "Floor platform on 4 × 4 skids", 1, "8 × 6 ft"],
+        ["Wall frames", "Wall frame, 2 × 4 studs at 16 in", 4, "8 × 6 ft"],
+        ["Sheathing", "Wall sheathing, T1-11", 7, "4 × 8 ft"],
+        ["Door", "Door, ledged and braced", 1, "36 × 74 in"],
+        ["Roof", "Roof panel, OSB + shingles", 2, "4 × 8 ft"]
+      ],
+      "sampleRows": [1, 2, 3, 4, 5]
+    },
+    {
+      "slug": "root-cellar",
+      "n": 6,
+      "drawing": "cellar",
+      "title": "The Root Cellar",
+      "task": "Store",
+      "headline": "A root cellar, in 38 parts.",
+      "summary": "The Root Cellar manual: an 8 × 6 ft half-buried cellar with steps, hatch and vent, in 5 assemblies.",
+      "pages": 36,
+      "plans": 9,
+      "parts": 38,
+      "scale": "1:20",
+      "sizeMb": 6.0,
+      "assemblies": [
+        ["Block walls", "Concrete block wall, 8 in", 4, "8 × 6 × 6 ft"],
+        ["Steps", "Step, poured concrete", 4, "36 × 10 in"],
+        ["Roof slab", "Roof slab, insulated", 1, "9 × 7 ft"],
+        ["Hatch", "Access hatch, insulated", 1, "30 × 30 in"],
+        ["Vent stack", "Vent stack, 4 in PVC", 1, "4 ft"]
+      ],
+      "sampleRows": [1, 2, 3, 4, 5]
+    }
+  ]
+}

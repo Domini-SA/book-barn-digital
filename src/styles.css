@@ -1,0 +1,206 @@
+@import 'tailwindcss';
+@import '@fontsource/google-sans-code/latin-500.css';
+@import '@fontsource/google-sans-code/latin-800.css';
+@import '@fontsource/radio-canada/latin-400.css';
+@import '@fontsource/radio-canada/latin-600.css';
+
+/* Tokens da direção A — Vista Explodida (07 Design System, 2026-11-09): esmalte-alfafa, tinta e branco. */
+@theme {
+  --breakpoint-*: initial;
+  --breakpoint-sm: 30rem;
+  --breakpoint-md: 48rem;
+  --breakpoint-lg: 64rem;
+  --breakpoint-xl: 90rem;
+
+  --color-*: initial;
+  --color-bg: #859f04;
+  --color-bg-ink: #14160a;
+  --color-surface: #ffffff;
+  --color-surface-alt: #e7ebd3;
+  --color-ink: #14160a;
+  --color-on-ink: #ffffff;
+  --color-text-soft: #4d5240;
+  --color-accent-on-ink: #859f04;
+  --color-primary: #14160a;
+  --color-primary-hover: #2c3016;
+  --color-primary-pressed: #000000;
+  --color-on-primary: #ffffff;
+  --color-secondary: #859f04;
+  --color-secondary-hover: #9db82a;
+  --color-focus: #14160a;
+  --color-focus-on-ink: #ffffff;
+  --color-error: #b3261e;
+  --color-error-on-ink: #ff8a80;
+  --color-success: #1f6b2a;
+  --color-disabled: #c9cfb0;
+  --color-on-disabled: #4d5240;
+  --color-line: #14160a;
+  --color-line-on-ink: #ffffff;
+  --color-highlight: #ffffff;
+  --color-transparent: transparent;
+  --color-current: currentColor;
+
+  /* Google Sans Code 800 nos títulos, 500 em cotas e numeração; Radio Canada no corpo e na interface. */
+  --font-code: 'Google Sans Code', ui-monospace, monospace;
+  --font-sans: 'Radio Canada', system-ui, sans-serif;
+
+  /* Escalam do frame 390 até o 1440 (valores do 07). */
+  --text-display: clamp(2.75rem, 1.73rem + 4.19vw, 5.5rem);
+  --text-display--line-height: 1.05;
+  --text-h1: clamp(2.5rem, 2.13rem + 1.52vw, 3.5rem);
+  --text-h1--line-height: 1.05;
+  --text-h2: clamp(1.875rem, 1.64rem + 0.95vw, 2.5rem);
+  --text-h2--line-height: 1.1;
+  --text-h3: 1.5rem;
+  --text-h3--line-height: 1.2;
+  --text-body-l: clamp(1.0625rem, 0.99rem + 0.29vw, 1.25rem);
+  --text-body-l--line-height: 1.5;
+  --text-body: 1.0625rem;
+  --text-body--line-height: 1.55;
+  --text-nav: 1.0625rem;
+  --text-nav--line-height: 1.2;
+  --text-mono: 0.875rem;
+  --text-mono--line-height: 1.3;
+  --text-mono-l: 1rem;
+  --text-mono-l--line-height: 1.3;
+  --text-button: 1.125rem;
+  --text-button--line-height: 1;
+  --text-price-l: 3rem;
+  --text-price-l--line-height: 1;
+  --text-price-s: 1.75rem;
+  --text-price-s--line-height: 1;
+
+  --radius-*: initial;
+  --radius-sm: 2px;
+  --radius-balloon: 999px;
+
+  --motion-duration-press: 100ms;
+  --motion-duration-highlight: 150ms;
+  --motion-duration-step: 400ms;
+  --motion-duration-draw: 900ms;
+  --motion-ease-standard: cubic-bezier(0.2, 0, 0, 1);
+  --motion-ease-draw: cubic-bezier(0.65, 0, 0.35, 1);
+  --motion-ease-exit: cubic-bezier(0.4, 0, 1, 1);
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    scroll-padding-top: 5rem;
+    -webkit-text-size-adjust: 100%;
+  }
+  body {
+    @apply bg-bg font-sans text-body text-ink antialiased;
+    text-rendering: optimizeLegibility;
+  }
+  ::selection {
+    background: var(--color-ink);
+    color: var(--color-on-ink);
+  }
+  /* 07: anel de 3 px. Tinta sobre esmalte e branco; branco sobre tinta (.on-ink). */
+  :focus-visible {
+    outline: 3px solid var(--color-focus);
+    outline-offset: 3px;
+  }
+  .on-ink :focus-visible,
+  .on-ink:focus-visible {
+    outline-color: var(--color-focus-on-ink);
+  }
+  @media (prefers-reduced-motion: reduce) {
+    html {
+      scroll-behavior: auto;
+    }
+  }
+}
+
+/* Títulos: Google Sans Code ExtraBold. */
+@utility code {
+  font-family: var(--font-code);
+  font-weight: 800;
+  letter-spacing: -0.01em;
+}
+
+/* Cotas, rótulos e numeração: Google Sans Code Medium, caixa alta. */
+@utility mono {
+  font-family: var(--font-code);
+  font-weight: 500;
+  font-size: var(--text-mono);
+  line-height: var(--text-mono--line-height);
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+}
+
+/* Fita zebrada (07): tinta e esmalte, 24 px. No máximo duas por página. */
+@utility zebra {
+  height: 24px;
+  background: repeating-linear-gradient(-45deg, var(--color-ink) 0 12px, var(--color-bg) 12px 24px);
+}
+
+/* Desenhos (SVG exportados do Figma). Cores trocadas por classes na carga (src/shared/drawings.ts). */
+.dw {
+  color: var(--color-ink);
+}
+.dw .d-bg {
+  fill: var(--color-bg);
+}
+.dw .d-white {
+  fill: var(--color-surface);
+}
+.dw .callout {
+  cursor: pointer;
+  outline: none;
+}
+.dw .callout .d-white,
+.dw .callout text {
+  transition: fill var(--motion-duration-highlight) var(--motion-ease-standard);
+}
+.dw .callout.is-on .d-white {
+  fill: var(--color-ink);
+}
+.dw .callout.is-on text {
+  fill: var(--color-bg);
+}
+.dw .callout:focus-visible .d-white {
+  fill: var(--color-ink);
+}
+.dw .callout:focus-visible text {
+  fill: var(--color-bg);
+}
+.dw-on-surface .d-bg {
+  fill: var(--color-bg);
+}
+
+/* Traços se desenham uma vez (900 ms). Com "reduzir movimento", o desenho já aparece completo. */
+@media (prefers-reduced-motion: no-preference) {
+  .dw.draw path[stroke] {
+    stroke-dasharray: 1;
+    stroke-dashoffset: 1;
+    animation: dw-draw var(--motion-duration-draw) var(--motion-ease-draw) forwards;
+  }
+  .dw.draw .d-bg,
+  .dw.draw .d-white,
+  .dw.draw text {
+    opacity: 0;
+    animation: dw-fill 300ms var(--motion-ease-standard) 600ms forwards;
+  }
+}
+@keyframes dw-draw {
+  to {
+    stroke-dashoffset: 0;
+  }
+}
+@keyframes dw-fill {
+  to {
+    opacity: 1;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    transition-duration: 1ms !important;
+    transition-delay: 0ms !important;
+    animation: none !important;
+  }
+}
