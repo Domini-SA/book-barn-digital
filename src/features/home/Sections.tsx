@@ -1,5 +1,10 @@
 import { useState, type CSSProperties } from 'react';
 
+import coopImg from '@/assets/photos/coop-hens.jpg';
+import glovesImg from '@/assets/photos/gloves-marking-lumber.jpg';
+import bedsImg from '@/assets/photos/raised-beds.jpg';
+import tapeImg from '@/assets/photos/tape-measure-feet.jpg';
+
 import { getManual, manuals, pad, PRICE_MANUAL, SET, usd } from '@/shared/catalog';
 import { buy, faqs, home, sheet } from '@/shared/content';
 import {
@@ -11,6 +16,7 @@ import {
   Eyebrow,
   FaqList,
   PartsTable,
+  Photo,
   PriceTag,
   Reveal,
   Zebra,
@@ -53,6 +59,15 @@ export function Shelf() {
               ))}
             </h2>
             <p className="mt-6 max-w-[34rem] text-body-l">{home.shelf.body}</p>
+            <Photo
+              src={bedsImg}
+              alt={home.photos.beds.alt}
+              caption={home.photos.beds.caption}
+              width={1024}
+              height={705}
+              className="mt-10 max-w-[34rem]"
+              imgClassName="aspect-[3/2] object-[center_60%]"
+            />
           </Reveal>
           {manuals.map((m, i) => (
             <Reveal
@@ -170,7 +185,7 @@ function HingeDetail() {
   );
 }
 
-/** Notas gerais (06): para quem é, em tinta, com o detalhe A. */
+/** Notas gerais (06): para quem é, em tinta, com a foto da trena e o detalhe A. */
 export function Notes() {
   return (
     <section aria-labelledby="notes-title" className="on-ink bg-bg-ink text-on-ink">
@@ -187,6 +202,15 @@ export function Notes() {
           </h2>
           <p className="mt-8 max-w-[38rem] text-body-l">{home.notes.yes}</p>
           <p className="mt-5 max-w-[38rem] text-body-l">{home.notes.no}</p>
+          <Photo
+            src={tapeImg}
+            alt={home.photos.tape.alt}
+            caption={home.photos.tape.caption}
+            width={1024}
+            height={683}
+            className="mt-10 max-w-[38rem]"
+            imgClassName="aspect-[2/1] object-[30%_55%]"
+          />
         </Reveal>
         <Reveal i={1}>
           <HingeDetail />
@@ -196,7 +220,7 @@ export function Notes() {
   );
 }
 
-/** Aviso de segurança entre fitas zebradas (09: aviso no site e nos PDFs, sem promessa de resultado). */
+/** Aviso de segurança entre fitas zebradas (09: aviso no site e nos PDFs, sem promessa de resultado), com foto de mãos de luva. */
 export function Safety() {
   return (
     <section aria-labelledby="safety-title">
@@ -212,6 +236,15 @@ export function Safety() {
           <h2 id="safety-title" className="mt-4 code text-h2">
             {home.safety.title}
           </h2>
+          <Photo
+            src={glovesImg}
+            alt={home.photos.gloves.alt}
+            caption={home.photos.gloves.caption}
+            width={1024}
+            height={683}
+            className="mt-8 max-w-[30rem]"
+            imgClassName="aspect-[4/3] object-[60%_center]"
+          />
         </Reveal>
         <Reveal i={1}>
           <p className="max-w-[44rem] text-body-l">{home.safety.body}</p>
@@ -307,9 +340,8 @@ export function Refund() {
   );
 }
 
-/** Perguntas (06): "Asked on the build site." com a cisterna. */
+/** Perguntas (06): "Asked on the build site." com a foto de um galinheiro em uso. */
 export function Faq() {
-  const m = getManual('rain-cistern')!;
   return (
     <section
       id="faq"
@@ -321,10 +353,14 @@ export function Faq() {
         <h2 id="faq-title" className="mt-4 code text-h2">
           {home.faq.title}
         </h2>
-        <Drawing
-          name={m.drawing}
-          label={sheet.drawingA11y(m.title, m.assemblies.length)}
-          className="mt-10 hidden max-w-[11rem] lg:block"
+        <Photo
+          src={coopImg}
+          alt={home.photos.coop.alt}
+          caption={home.photos.coop.caption}
+          width={1024}
+          height={704}
+          className="mt-10 max-w-[30rem]"
+          imgClassName="aspect-[4/3] object-[70%_center]"
         />
       </Reveal>
       <Reveal i={1}>

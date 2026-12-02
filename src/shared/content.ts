@@ -116,6 +116,24 @@ export const home = {
     eyebrow: 'Sheet 09 · Questions',
     title: 'Asked on the build site.',
   },
+  photos: {
+    tape: {
+      alt: 'Close-up of two steel tape measures crossed, marked in feet and inches.',
+      caption: 'Ref. 03 · Tape, ft + in',
+    },
+    gloves: {
+      alt: 'Gloved hands marking a length of rough lumber with a carpenter pencil.',
+      caption: 'Ref. 00 · Gloves on, mark before you cut',
+    },
+    beds: {
+      alt: 'Rows of wooden raised beds with young cabbages and straw mulch in a fenced garden.',
+      caption: 'Ref. 02 · Raised beds, first season',
+    },
+    coop: {
+      alt: 'White hens inside a wood-framed coop with wire-mesh walls and a corrugated roof, on a sunny lawn.',
+      caption: 'Ref. 01 · Coop and run, built on site',
+    },
+  },
 };
 
 export const faqs = [
