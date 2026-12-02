@@ -64,7 +64,7 @@ export function Shelf() {
               alt={home.photos.beds.alt}
               caption={home.photos.beds.caption}
               width={1024}
-              height={705}
+              height={683}
               className="mt-10 max-w-[34rem]"
               imgClassName="aspect-[3/2] object-[center_60%]"
             />

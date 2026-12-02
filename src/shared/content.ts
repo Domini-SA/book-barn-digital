@@ -126,7 +126,7 @@ export const home = {
       caption: 'Ref. 00 · Gloves on, mark before you cut',
     },
     beds: {
-      alt: 'Rows of wooden raised beds with young cabbages and straw mulch in a fenced garden.',
+      alt: 'Rows of seedlings coming up in dark soil inside a wooden raised bed.',
       caption: 'Ref. 02 · Raised beds, first season',
     },
     coop: {
